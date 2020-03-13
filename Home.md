@@ -47,8 +47,10 @@ Ses données sont accessibles sous format XML, CSV et TEXT.
 Les données sont ordonnées par ordre alphabétique selon les pays et par ordre décroissante selon les années.  
 
 * **Catégories :**
-Les variables pays, céréale et flux sont catégorielles nominales et la variable année est catégorielle nominale
 
+
+Les variables pays, céréale et flux sont catégorielles nominales et la variable année est catégorielle nominale.
+Les variables coût et poids sont des variables quantitatives discrètes.
 
 
 
