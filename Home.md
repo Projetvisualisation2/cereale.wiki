@@ -11,7 +11,35 @@ Les données existent et elles sont disponible sur [UNDATA](http://data.un.org/D
 Notre travail consiste a faire une visualisation sur les exportations et les importations des produits céréaliers des pays de la CEDEAO. Il a pour but d'identifier les plus grands exportateurs et importateurs des différents  types de céréales.
 * **Ressources :**
 nous avons a notre disposition des crayons,une règle et du papier.
+#### préalables
+* **variables :**
+1. Country or Area : 
 
+Cette variable a pour modalité  14 pays de la CEDEAO. Nous n'avons pas trouver de données sur le Liberia,ce pays ne sera donc pas prise dans notre étude. Pour la suite de notre cette variable aura **pays** comme libelle. cette une variable indépendante.
+
+2. Year : 
+
+cette variable a pour modalité les années qui s’étendent sur la période de 1995 a 2018. Pour la suite de note étude cette variable aura pour libelle **année**. La variable est indépendante.  
+
+3. Commodity : 
+
+cette variable a pour modalité les différents types de céréales. Pour la suite de notre étude cette variable aura **céréales** comme libellé, 'est une variable indépendante.
+
+4. Flow : 
+
+cette variable a pour modalité les différents types d’échanges des produits céréaliers. pour la suite cette variable aurra pour libelle **flux** , c'est la variable dépendante.
+
+5. Trade (USD)
+
+Elle a pour modalité le coût des échanges en dollar. Elle aura pour libelle **coût**, il s'agit d;une variable indépendante.
+
+6. Weight (kg)
+
+Elle a pour modalité le poids (en kilogramme) des différents types de céréales. Elle aura pour libelle **poids**, il s'agit d'une variable indépendante.
+
+
+
+5.  
 
 
 
