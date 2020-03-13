@@ -42,11 +42,12 @@ Elle a pour modalité le poids (en kilogramme) des différents types de céréal
 * **Les types de données :**
 
 Les variables pays, céréales, année et flux sont  de types qualitatives.
-Les variables Coût et poids sont de types quantitatives.
+Les variables coût et poids sont de types quantitatives.
 Ses données sont accessibles sous format XML, CSV et TEXT.
 Les données sont ordonnées par ordre alphabétique selon les pays et par ordre décroissante selon les années.  
 
 * **Catégories :**
+Les variables pays, céréale et flux sont catégorielles nominales et la variable année est catégorielle nominale
 
 
 
