@@ -48,9 +48,20 @@ Les données sont ordonnées par ordre alphabétique selon les pays et par ordre
 
 * **Catégories :**
 
-
 Les variables pays,année, céréale et flux sont catégorielles nominales et
 les variables coût et poids sont des variables quantitatives discrètes.
+
+
+* **Temporel :**
+
+Les données sont en streaming et stockées sur plusieurs années.
+
+
+* **Gamme et distribution :**
+
+
+
+
 
 
 
