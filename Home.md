@@ -61,6 +61,7 @@ Les données sont en streaming et stockées sur plusieurs années.
 
 
 ## choix finaux des desssins du five design Sketch
+![](https://github.com/Projetvisualisation2/visualisation-CEDEAO-cereales/blob/master/893fb171-487f-47c9-a9d1-49d08f321b8f.jpg)
 
 
 
