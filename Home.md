@@ -1,4 +1,4 @@
-Welcome to the visualisation-CEDEAO-cereales wiki!
+>Welcome to the visualisation-CEDEAO-cereales wiki!
 
 # Visualisation des données sur l'exportation et l'importation du céréales
 ##  Five Design Sketch (**FDS**)
@@ -58,6 +58,14 @@ Les données sont en streaming et stockées sur plusieurs années.
 
 
 * **Gamme et distribution :**
+
+
+## choix finaux des desssins du five design Sketch
+
+
+
+
+
 
 
 
