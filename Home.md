@@ -60,7 +60,12 @@ Les données sont en streaming et stockées sur plusieurs années.
 * **Gamme et distribution :**
 
 
-## choix finaux des desssins du five design Sketch
+## choix finaux des desssins du five design Sketch 
+
+
+Cette image montre un visualisation dynamique d'une carte de la zone CEDEAO, en effet c'est une carte de chaleur en fonction soit de la quantité, soit du coût par rapport au flux(exportation, importation), a(ux) l’Année(s) et au(x) céréale(s).
+nous pouvons visualiser sur carte par exemple la quantité importée des céréales ou encore mieux la quantité du riz importée en 2016.  
+
 ![](https://github.com/Projetvisualisation2/visualisation-CEDEAO-cereales/blob/master/893fb171-487f-47c9-a9d1-49d08f321b8f.jpg)
 
 
