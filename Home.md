@@ -68,7 +68,7 @@ nous pouvons visualiser sur carte par exemple la quantité importée des céréa
 
 ![](https://github.com/Projetvisualisation2/visualisation-CEDEAO-cereales/blob/master/893fb171-487f-47c9-a9d1-49d08f321b8f.jpg)
 
-![]https://github.com/Projetvisualisation2/visualisation-CEDEAO-cereales/blob/master/785127aa-f71a-4f31-ba3a-ba1c15c8c3f4.JPG
+![](https://github.com/Projetvisualisation2/visualisation-CEDEAO-cereales/blob/master/785127aa-f71a-4f31-ba3a-ba1c15c8c3f4.JPG)
 
 
 
